@@ -119,7 +119,7 @@ $ python3 project.py build
 
 これはDocker上ではないところで。
 
-[[Kflash(CLI操作)とMaixPy IDEでUnitV AI Cameraの環境構築 - Qiita](https://qiita.com/shirokuma89dev/items/76c18d5aabd26c613d3f)](https://qiita.com/shirokuma89dev/items/76c18d5aabd26c613d3f)
+[Kflash(CLI操作)とMaixPy IDEでUnitV AI Cameraの環境構築 - Qiita](https://qiita.com/shirokuma89dev/items/76c18d5aabd26c613d3f)](https://qiita.com/shirokuma89dev/items/76c18d5aabd26c613d3f)
 
 ```bash
 kflash -b 1500000 -B goE -S ./projects/maixpy_m5stickv/build/maixpy.bin
